@@ -120,3 +120,11 @@ a.facet-card .soon{text-decoration:underline;text-underline-offset:3px}
 .editor-card .ident{color:#c4b5fd;font-weight:600}
 .editor-card p{margin:0 0 .7em}
 @media (max-width:640px){.editor-card{grid-template-columns:1fr;justify-items:start}}
+/* Photoreal facet portraits (hub) */
+.facet-photo{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:top;border-radius:12px;border:1px solid color-mix(in srgb,var(--a) 45%,transparent);box-shadow:0 10px 30px -14px var(--a);margin-bottom:12px}
+.editor-photo{display:block;width:220px;height:auto;aspect-ratio:3/4;object-fit:cover;object-position:top;border-radius:16px;border:1px solid rgba(167,139,250,.45);filter:drop-shadow(0 0 22px rgba(167,139,250,.35))}
+.facet-row.has-photo{display:grid;grid-template-columns:260px 1fr;gap:28px;align-items:start}
+.row-photo{display:block;width:100%;height:auto;border-radius:14px;border:1px solid color-mix(in srgb,var(--a) 45%,transparent);box-shadow:0 12px 34px -16px var(--a)}
+.fr-body{min-width:0}
+@media (max-width:760px){.facet-row.has-photo{grid-template-columns:1fr}.fr-photo{max-width:320px}}
+@media (max-width:640px){.editor-photo{width:min(100%,260px)}}
